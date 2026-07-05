@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #1A1512;
+  --foreground: #F5EFEC;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-inter), sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #1A1512;
+}
+::-webkit-scrollbar-thumb {
+  background: #3A302A;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C9A79C;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Utility classes for smooth transition and filters */
+.blur-reveal {
+  filter: blur(10px);
+  opacity: 0;
+  transition: filter 0.8s ease, opacity 0.8s ease;
+}
+
+.blur-reveal.active {
+  filter: blur(0);
+  opacity: 1;
+}
